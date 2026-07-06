@@ -1,0 +1,12 @@
+name: DropParty
+main: spot.dropparty.DropParty
+version: ${project.version}
+author: A DoG NaMeD SpoT
+api-version: 1.21.11
+commands:
+   dropparty:
+      description: Main command to access DropParty.
+      usage: /<command>
+      permission: <plugin name>.use
+      permission-message: You don't have <permission>
+

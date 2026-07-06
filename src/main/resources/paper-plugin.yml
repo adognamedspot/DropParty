@@ -1,0 +1,10 @@
+name: DropParty
+main: spot.dropparty.DropParty
+version: ${project.version}
+author: A DoG NaMeD SpoT
+api-version: '1.21.11'
+permissions:
+   DropParty.use:
+      description: Allows DropParty command
+      default: false
+
